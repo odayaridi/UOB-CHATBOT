@@ -1,0 +1,177 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Page Not Found - UOB AI Assistant</title>
+     <link rel="icon" type="image/svg+xml" href="/BalamandLogo.png" />
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+    
+    <style>
+        :root {
+            --uob-yellow: #f9dc2b; 
+            --uob-moodle-blue: #156596;
+            --bg-color: #f4f7f6;
+            --card-bg: #ffffff;
+            --text-dark: #333333;
+            --text-grey: #666666;
+            --shadow: 0 4px 20px rgba(0, 0, 0, 0.08);
+        }
+
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+
+        body {
+            font-family: 'Inter', sans-serif;
+            background-color: var(--bg-color);
+            min-height: 100vh;
+            display: flex;
+            flex-direction: column;
+        }
+
+        /* --- GLOBAL HEADER (Matches Chatbot) --- */
+        .global-header {
+            width: 100%;
+            height: 100px;
+            background-color: var(--uob-moodle-blue);
+            display: flex;
+            align-items: center;
+            padding: 0 30px;
+            box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+        }
+
+        .header-content {
+            display: flex;
+            align-items: center;
+            gap: 20px;
+            width: 100%;
+            max-width: 1200px;
+            margin: 0 auto;
+        }
+
+        .global-header img {
+            height: 75px;
+            width: auto;
+            background: transparent;
+        }
+
+        .global-header h1 {
+            color: white;
+            font-size: 2rem;
+            font-weight: 600; 
+            letter-spacing: 0.5px;
+        }
+
+        /* --- 404 CONTENT WRAPPER --- */
+        .error-wrapper {
+            flex: 1;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            padding: 20px;
+            text-align: center;
+        }
+
+        .error-card {
+            background: var(--card-bg);
+            padding: 60px 40px;
+            border-radius: 12px;
+            box-shadow: var(--shadow);
+            max-width: 500px;
+            width: 100%;
+            animation: fadeIn 0.5s ease;
+        }
+
+        @keyframes fadeIn {
+            from { opacity: 0; transform: translateY(20px); }
+            to { opacity: 1; transform: translateY(0); }
+        }
+
+        .error-code {
+            font-size: 6rem;
+            font-weight: 700;
+            color: var(--uob-moodle-blue);
+            line-height: 1;
+            margin-bottom: 10px;
+        }
+
+        .error-title {
+            font-size: 1.5rem;
+            font-weight: 600;
+            color: var(--text-dark);
+            margin-bottom: 15px;
+        }
+
+        .error-message {
+            color: var(--text-grey);
+            font-size: 1rem;
+            line-height: 1.6;
+            margin-bottom: 30px;
+        }
+
+        /* --- BACK BUTTON (UOB Yellow) --- */
+        .back-btn {
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            gap: 8px;
+            background-color: var(--uob-yellow);
+            color: var(--text-dark);
+            text-decoration: none;
+            padding: 12px 25px;
+            border-radius: 30px;
+            font-weight: 600;
+            font-size: 1rem;
+            transition: transform 0.2s, filter 0.2s;
+        }
+
+        .back-btn:hover {
+            transform: translateY(-2px);
+            filter: brightness(0.95);
+        }
+
+        .back-btn svg {
+            width: 20px;
+            height: 20px;
+            fill: var(--text-dark);
+        }
+
+        /* Responsive */
+        @media (max-width: 768px) {
+            .global-header { height: 80px; padding: 0 20px; }
+            .global-header img { height: 50px; }
+            .global-header h1 { font-size: 1.4rem; }
+            .error-code { font-size: 4rem; }
+        }
+    </style>
+</head>
+<body>
+
+    <!-- Global Header -->
+    <div class="global-header">
+        <div class="header-content">
+            <img src="/BalamandLogo.png" alt="University of Balamand Logo">
+            <h1>University of Balamand Chatbot</h1>
+        </div>
+    </div>
+
+    <!-- 404 Content -->
+    <div class="error-wrapper">
+        <div class="error-card">
+            <div class="error-code">404</div>
+            <div class="error-title">Page Not Found</div>
+            <p class="error-message">
+                Oops! The page you are looking for doesn't exist or has been moved. 
+                Let's get you back to the assistant.
+            </p>
+            
+            <a href="/chatbot" class="back-btn">
+                <svg viewBox="0 0 24 24">
+                    <path d="M20 11H7.83l5.59-5.59L12 4l-8 8 8 8 1.41-1.41L7.83 13H20v-2z"/>
+                </svg>
+                Back to Chatbot
+            </a>
+        </div>
+    </div>
+
+</body>
+</html>
