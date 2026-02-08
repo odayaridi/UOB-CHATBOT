@@ -241,6 +241,16 @@ All FAQ data is stored in MariaDB, allowing:
 ---
 ## Screenshots
 <img width="1917" height="962" alt="image" src="https://github.com/user-attachments/assets/34c4c6ae-8d9d-470b-8111-aeca08360ef6" />
+
+<br /><br />
+
 <img width="1918" height="975" alt="image" src="https://github.com/user-attachments/assets/b167075e-236d-4e1c-9451-e16be004eac1" />
+
+<br /><br />
+
 <img width="1918" height="963" alt="image" src="https://github.com/user-attachments/assets/fb550449-f00d-464d-9214-b487294b0dfc" />
+
+<br /><br />
+
 <img width="1917" height="971" alt="image" src="https://github.com/user-attachments/assets/bc9a0c40-f6e1-4c12-8134-eb1133e28314" />
+
